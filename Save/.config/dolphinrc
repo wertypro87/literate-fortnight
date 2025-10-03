@@ -1,0 +1,9 @@
+[General]
+Version=201
+ViewPropsTimestamp=2025,10,2,23,25,18.11
+
+[MainWindow]
+MenuBar=Disabled
+ToolBarsMovable=Disabled
+VNC-0 XPosition 1366x768=303
+VNC-0 YPosition 1366x768=120

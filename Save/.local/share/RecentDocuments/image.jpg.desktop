@@ -1,0 +1,6 @@
+[Desktop Entry]
+Icon=image-jpeg
+Name=image.jpg
+Type=Link
+URL[$e]=file:$HOME/Pictures/image.jpg
+X-KDE-LastOpenedWith=org.kde.plasmashell

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Icon=application-x-ms-dos-executable
+Name=Firefox Installer.exe
+Type=Link
+URL[$e]=file:$HOME/Downloads/Firefox Installer.exe
+X-KDE-LastOpenedWith=wine
